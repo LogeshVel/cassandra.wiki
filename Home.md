@@ -118,6 +118,20 @@ Same like SQL data types and also supports colection datatypes as well (key valu
 ![image](https://user-images.githubusercontent.com/69865283/208812804-f1cb6572-e867-48a3-98b5-bfa141de002f.png)
 
 
+# Update
+
+![image](https://user-images.githubusercontent.com/69865283/208925369-d4889094-a89b-4084-9373-8e2fd275f15f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208925457-ca181834-600b-41da-ba13-9f528d26503e.png)
+
+# Delete
+
+![image](https://user-images.githubusercontent.com/69865283/208925560-632de725-67b3-4bd0-ae49-5998d982e674.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208925630-e83c03ae-9eb1-46e8-b64b-9edf44c8e250.png)
+
+
+
 
 
 
