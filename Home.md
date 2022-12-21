@@ -93,7 +93,27 @@ Its kindof extra layer of abstraction to organize a table.
 ![image](https://user-images.githubusercontent.com/69865283/208812370-588a32ba-6ed5-4d12-b1ba-df55406741dd.png)
 
 
+# Data Types
 
+Same like SQL data types and also supports colection datatypes as well (key value pairs)
+
+![image](https://user-images.githubusercontent.com/69865283/208812532-29f87a34-9a40-4f96-9687-80ed8c720260.png)
+
+## map
+
+![image](https://user-images.githubusercontent.com/69865283/208812560-34212f81-5f1f-421d-881f-19dd8695705f.png)
+
+## set
+
+![image](https://user-images.githubusercontent.com/69865283/208812709-dda79541-7e92-40e6-be88-07f9929ccd06.png)
+
+## list
+
+![image](https://user-images.githubusercontent.com/69865283/208812732-574228ca-2feb-489e-88cf-aebefe96b8df.png)
+
+## user defined
+
+![image](https://user-images.githubusercontent.com/69865283/208812804-f1cb6572-e867-48a3-98b5-bfa141de002f.png)
 
 
 
