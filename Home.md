@@ -78,6 +78,20 @@ Row is a single entry in a table
 
 ![image](https://user-images.githubusercontent.com/69865283/208811459-53fd96c0-6dd2-4aa8-ada2-cb41e824b61d.png)
 
+# KeySpaces
+
+Its kindof extra layer of abstraction to organize a table.
+
+![image](https://user-images.githubusercontent.com/69865283/208811680-ea0a3689-8ca2-43f9-bbe6-86665acfad04.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208812114-6d726fe4-5cab-4e91-8f6f-d000c317c3bf.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208812255-1879864f-32f4-4b02-a780-d063c050435e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208812324-941a484b-2077-4e49-8fa4-b7897f63cbc0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208812370-588a32ba-6ed5-4d12-b1ba-df55406741dd.png)
+
 
 
 
