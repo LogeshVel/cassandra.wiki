@@ -38,6 +38,51 @@ Row is a single entry in a table
 
 ![image](https://user-images.githubusercontent.com/69865283/208808193-772925ee-effd-486f-a15c-5c54d7ca23e0.png)
 
+# CQL
+
+![image](https://user-images.githubusercontent.com/69865283/208809205-d58f8c3c-3e34-4e25-9353-ffb9cf812351.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208809288-05242c57-bcc3-4e38-8d8d-655f4626b9a3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208809333-c610baaa-6e78-4a39-b876-b7bf81ce865f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208809626-bc685e87-0e2f-4b1e-b947-398fb0206336.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208809674-c1355b73-cd14-4fc4-a89c-f2b38d54377d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208809724-4cf1b07f-bf15-420a-8a59-75f05ee3d1de.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208810588-f1ee6142-1eb7-4048-bd70-87416a7cc72a.png)
+
+## Questions
+
+![image](https://user-images.githubusercontent.com/69865283/208810720-28012415-bd44-4076-a294-4126a4c8883d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208810785-d33affca-726b-47e3-a8f9-4663c1d216b8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208810933-b8258fa0-55b3-4c67-9af4-fdf0563e6cf5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811054-d5e0db0a-d9b4-42dd-b0c1-17f1a1ce0b77.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811101-d1312717-a243-455a-b675-c65e0742921f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811148-82983224-81a3-410b-9270-4187379cfdf8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811223-f3116fdb-1afe-46ae-9a55-1184f84f4de5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811304-1c3b6834-e97f-4ea8-b44c-a2cc1c7540e7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811352-12deddc2-bd52-41e2-b0ef-c0f77e0b2b97.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811376-0e02b55f-b862-4399-b7e8-1967039f4d9b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208811459-53fd96c0-6dd2-4aa8-ada2-cb41e824b61d.png)
+
+
+
+
+
+
 
 
 
