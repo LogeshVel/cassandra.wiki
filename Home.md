@@ -92,6 +92,8 @@ Its kindof extra layer of abstraction to organize a table.
 
 ![image](https://user-images.githubusercontent.com/69865283/208812370-588a32ba-6ed5-4d12-b1ba-df55406741dd.png)
 
+![image](https://user-images.githubusercontent.com/69865283/208814320-5afecb7e-3cea-476f-aed9-ec1cb92eba1d.png)
+
 
 # Data Types
 
