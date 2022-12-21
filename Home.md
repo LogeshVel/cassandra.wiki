@@ -140,6 +140,11 @@ Same like SQL data types and also supports colection datatypes as well (key valu
 ![image](https://user-images.githubusercontent.com/69865283/208928975-a9e01ee0-d1ec-4dc4-b2d3-d1a5cfcf3e59.png)
 
 
+# Resources
+
+![image](https://user-images.githubusercontent.com/69865283/208929307-d0a77991-2481-4878-8af5-419180d9e96c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208929363-5ae8e4e1-6c1d-4e79-97f9-131fa3fc442f.png)
 
 
 
