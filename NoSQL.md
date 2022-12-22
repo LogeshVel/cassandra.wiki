@@ -1,5 +1,13 @@
 NoSQL - Not Only SQL
 
+![image](https://user-images.githubusercontent.com/69865283/209043686-05e562e7-7549-47f3-ac9b-dab579295983.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209043752-26d06740-a369-4062-8dac-547147e6bd8f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209043795-5903bd89-b5f2-41b2-aafe-3eee017238f0.png)
+
+
+
 # Key-Value store
 
 ![image](https://user-images.githubusercontent.com/69865283/209042501-4a15c587-6527-4152-afd9-aed8c5ede120.png)
